@@ -173,7 +173,7 @@ export const CONTENT = [
     stops: [
       {
         label: 'WHAT',
-        text: 'Line-level locks for AI agents. They can read what you lock and rewrite everything around it, but they can\'t change a locked word, and only a person can unlock one. The code side is public; the desktop app for documents isn\'t yet.',
+        text: 'Line-level locks for AI agents. They can read what you lock and rewrite everything around it, but they can\'t change a locked word, and only a person can unlock one. The code side is out now as an official Python package, v1.0 on PyPI. The desktop app for documents isn\'t public yet.',
       },
       {
         label: 'CODE',
@@ -202,7 +202,7 @@ export const CONTENT = [
         links: [
           { label: 'lockword.dev', url: 'https://lockword.dev/' },
           { label: 'Source code', url: 'https://github.com/bl0opy/lockword' },
-          { label: 'PyPI', url: 'https://pypi.org/project/lockword/' },
+          { label: 'Released on PyPI · v1.0', url: 'https://pypi.org/project/lockword/' },
         ],
       },
     ],
