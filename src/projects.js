@@ -169,11 +169,11 @@ export const CONTENT = [
   },
   {
     title: 'Lockword',
-    tag: 'AI tooling, not public yet',
+    tag: 'Python, AI tooling',
     stops: [
       {
         label: 'WHAT',
-        text: 'Line-level locks for AI agents. They can read what you lock and rewrite everything around it, but they can\'t change a locked word, and only a person can unlock one. It isn\'t public yet, so this covers what it does rather than how.',
+        text: 'Line-level locks for AI agents. They can read what you lock and rewrite everything around it, but they can\'t change a locked word, and only a person can unlock one. The code side is public; the desktop app for documents isn\'t yet.',
       },
       {
         label: 'CODE',
@@ -183,6 +183,8 @@ export const CONTENT = [
           ['Agents', 'Claude Code and Codex are stopped before a locked edit lands'],
           ['Other tools', 'Cursor, Copilot, Aider and hand edits are caught at commit and push'],
           ['Pull requests', 'A required GitHub check, including PRs from cloud agents'],
+          ['Install', 'pipx install lockword, then lockword init'],
+          ['Local', 'No network, accounts or server'],
         ],
       },
       {
@@ -193,6 +195,13 @@ export const CONTENT = [
           ['Formats', 'DOCX, MD, TXT, XLSX, CSV, PPTX, PDF'],
           ['Review', 'Changes arrive inline as a diff to accept or reject'],
           ['Verify', 'Check any exported copy to see each lock is still intact'],
+        ],
+      },
+      {
+        label: 'LINKS',
+        links: [
+          { label: 'lockword.dev', url: 'https://lockword.dev/' },
+          { label: 'Source code', url: 'https://github.com/bl0opy/lockword' },
         ],
       },
     ],
