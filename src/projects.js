@@ -202,6 +202,7 @@ export const CONTENT = [
         links: [
           { label: 'lockword.dev', url: 'https://lockword.dev/' },
           { label: 'Source code', url: 'https://github.com/bl0opy/lockword' },
+          { label: 'PyPI', url: 'https://pypi.org/project/lockword/' },
         ],
       },
     ],
