@@ -173,28 +173,27 @@ export const CONTENT = [
     stops: [
       {
         label: 'WHAT',
-        text: 'Line-level locks for AI agents. They can read what you lock and rewrite everything around it, but they can\'t change a locked word, and only a person can unlock one. The code side is out now as an official Python package, v1.0 on PyPI. The desktop app for documents isn\'t public yet.',
+        text: 'Locks for AI coding agents. They can read locked code and rewrite everything around it, but they can\'t change it, and only a person can unlock it. Out now as an official Python package, v1.0 on PyPI.',
       },
       {
-        label: 'CODE',
-        text: 'One comment locks a function, class, method or region, so agents can run without approving every edit. The same change always gets the same verdict, and anything it can\'t verify is rejected.',
+        label: 'LOCKS',
+        text: 'One comment locks a function, class, method or region, so agents can run without approving every edit.',
         specs: [
           ['Mark', '# @lock, right in the code'],
-          ['Agents', 'Claude Code and Codex are stopped before a locked edit lands'],
-          ['Other tools', 'Cursor, Copilot, Aider and hand edits are caught at commit and push'],
-          ['Pull requests', 'A required GitHub check, including PRs from cloud agents'],
+          ['Regions', '# @lock-start and # @lock-end around any block'],
+          ['Signature', '# @lock signature keeps the interface, lets the body change'],
+          ['Tests', '# @lock tests locks every existing test and fixture'],
           ['Install', 'pipx install lockword, then lockword init'],
-          ['Local', 'No network, accounts or server'],
         ],
       },
       {
-        label: 'DOCS',
-        text: 'A desktop app brings the same locks to documents, spreadsheets and slides. Hand AI the whole file and review only its suggestions.',
+        label: 'ENFORCE',
+        text: 'Enforcement is deterministic code, not prompting. The same change always gets the same verdict, and anything it can\'t verify is rejected.',
         specs: [
-          ['Lock', 'A sentence, a clause, a cell or slide text'],
-          ['Formats', 'DOCX, MD, TXT, XLSX, CSV, PPTX, PDF'],
-          ['Review', 'Changes arrive inline as a diff to accept or reject'],
-          ['Verify', 'Check any exported copy to see each lock is still intact'],
+          ['Agents', 'Claude Code and Codex are stopped before a locked edit lands'],
+          ['Other tools', 'Cursor, Copilot, Aider and hand edits are caught at commit and push'],
+          ['Pull requests', 'A required GitHub check, including PRs from cloud agents'],
+          ['Local', 'No network, accounts or server'],
         ],
       },
       {
